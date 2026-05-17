@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Promises Project</title>
+    <link rel="stylesheet" href="/src/styles/main.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>JavaScript: Promises, Async/Await &amp; Error Handling</h1>
+      <p class="subtitle">
+        Демонстрація трьох підходів до асинхронної роботи з Fetch API
+      </p>
+    </header>
+
+    <main class="container">
+      <section class="card" data-section="promises">
+        <header class="card__header">
+          <h2>1. Promises (then)</h2>
+          <button class="btn" data-action="run-promises">Виконати запит</button>
+        </header>
+        <div class="card__status" data-status="promises">Очікування…</div>
+        <pre class="card__output" data-output="promises"></pre>
+      </section>
+
+      <section class="card" data-section="async">
+        <header class="card__header">
+          <h2>2. Async / Await</h2>
+          <button class="btn" data-action="run-async">Виконати запит</button>
+        </header>
+        <div class="card__status" data-status="async">Очікування…</div>
+        <pre class="card__output" data-output="async"></pre>
+      </section>
+
+      <section class="card" data-section="try-catch">
+        <header class="card__header">
+          <h2>3. Try / Catch + Fallback</h2>
+          <button class="btn" data-action="run-try-catch">
+            Виконати запит
+          </button>
+        </header>
+        <div class="card__status" data-status="try-catch">Очікування…</div>
+        <pre class="card__output" data-output="try-catch"></pre>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        API:
+        <a
+          href="https://jsonplaceholder.typicode.com"
+          target="_blank"
+          rel="noopener"
+          >JSONPlaceholder</a
+        >
+      </p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
